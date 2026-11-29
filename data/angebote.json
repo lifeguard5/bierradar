@@ -1,12 +1,12 @@
 {
   "_hinweis": "Automatisch erzeugt vom Bierradar-Scraper. Quelle: marktguru.de. Nicht von Hand bearbeiten.",
-  "stand": "2026-11-28T14:45:58.456910+01:00",
+  "stand": "2026-11-29T14:53:06.198278+01:00",
   "quelle": "marktguru.de",
   "fehler": [],
   "angebote": [
     {
-      "bier_id": "moenchshof",
-      "bier_name": "Mönchshof Hell",
+      "bier_id": "hasseroeder",
+      "bier_name": "Hasseröder",
       "markt_name": "REWE",
       "markt_ort": "Breuna",
       "entfernung_km": 0.3,
@@ -16,9 +16,97 @@
         "Bad Arolsen"
       ],
       "ort_verifiziert": true,
-      "titel": "versch. Sorten, auch alkoholfrei, je 20 x 0,5-l-Fl.-Kasten zzgl. 4.50 Pfand",
+      "titel": "je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand",
+      "preis": "8,99",
+      "gueltig_bis": "2026-12-05T22:59:59Z",
+      "gebinde_typ": "Kasten",
+      "anzahl": 20,
+      "einzelgroesse_l": 0.5,
+      "gesamt_l": 10.0,
+      "preis_pro_liter": "0,90",
+      "quelle": "marktguru"
+    },
+    {
+      "bier_id": "hasseroeder",
+      "bier_name": "Hasseröder",
+      "markt_name": "REWE",
+      "markt_ort": "Breuna",
+      "entfernung_km": 0.3,
+      "weitere_orte": [
+        "Volkmarsen",
+        "Warburg",
+        "Bad Arolsen"
+      ],
+      "ort_verifiziert": true,
+      "titel": "je 24 x 0,33/20 x 0,5-l-Fl.-Kasten zzgl. 3.42/3.10 Pfand",
+      "preis": "8,49",
+      "gueltig_bis": "2026-12-05T22:59:59Z",
+      "gebinde_typ": "Kasten",
+      "anzahl": 24,
+      "einzelgroesse_l": 0.33,
+      "gesamt_l": 7.92,
+      "preis_pro_liter": "1,07",
+      "quelle": "marktguru"
+    },
+    {
+      "bier_id": "veltins",
+      "bier_name": "Veltins",
+      "markt_name": "REWE",
+      "markt_ort": "Breuna",
+      "entfernung_km": 0.3,
+      "weitere_orte": [
+        "Volkmarsen",
+        "Warburg",
+        "Bad Arolsen"
+      ],
+      "ort_verifiziert": true,
+      "titel": "je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand",
+      "preis": "10,99",
+      "gueltig_bis": "2026-12-05T22:59:59Z",
+      "gebinde_typ": "Kasten",
+      "anzahl": 20,
+      "einzelgroesse_l": 0.5,
+      "gesamt_l": 10.0,
+      "preis_pro_liter": "1,10",
+      "quelle": "marktguru"
+    },
+    {
+      "bier_id": "veltins",
+      "bier_name": "Veltins",
+      "markt_name": "REWE",
+      "markt_ort": "Breuna",
+      "entfernung_km": 0.3,
+      "weitere_orte": [
+        "Volkmarsen",
+        "Warburg",
+        "Bad Arolsen"
+      ],
+      "ort_verifiziert": true,
+      "titel": "je 24 x 0,33/20 x 0,5-l-Fl.-Kasten zzgl. 3.42/3.10 Pfand",
+      "preis": "10,99",
+      "gueltig_bis": "2026-12-05T22:59:59Z",
+      "gebinde_typ": "Kasten",
+      "anzahl": 24,
+      "einzelgroesse_l": 0.33,
+      "gesamt_l": 7.92,
+      "preis_pro_liter": "1,39",
+      "quelle": "marktguru"
+    },
+    {
+      "bier_id": "erdinger",
+      "bier_name": "Erdinger Weißbier",
+      "markt_name": "REWE",
+      "markt_ort": "Breuna",
+      "entfernung_km": 0.3,
+      "weitere_orte": [
+        "Volkmarsen",
+        "Warburg",
+        "Bad Arolsen"
+      ],
+      "ort_verifiziert": true,
+      "titel": "oder Brauhaus auch alkoholfrei, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand",
       "preis": "13,99",
-      "gueltig_bis": "2026-11-28T22:59:59Z",
+      "gueltig_bis": "2026-12-05T22:59:59Z",
       "gebinde_typ": "Kasten",
       "anzahl": 20,
       "einzelgroesse_l": 0.5,
@@ -27,30 +115,8 @@
       "quelle": "marktguru"
     },
     {
-      "bier_id": "veltins",
-      "bier_name": "Veltins",
-      "markt_name": "REWE",
-      "markt_ort": "Breuna",
-      "entfernung_km": 0.3,
-      "weitere_orte": [
-        "Volkmarsen",
-        "Warburg",
-        "Bad Arolsen"
-      ],
-      "ort_verifiziert": true,
-      "titel": "je 24 x 0,33-l-Fl.-Kasten zzgl. 3.42 Pfand",
-      "preis": "13,99",
-      "gueltig_bis": "2026-11-28T22:59:59Z",
-      "gebinde_typ": "Kasten",
-      "anzahl": 24,
-      "einzelgroesse_l": 0.33,
-      "gesamt_l": 7.92,
-      "preis_pro_liter": "1,77",
-      "quelle": "marktguru"
-    },
-    {
-      "bier_id": "veltins",
-      "bier_name": "Veltins",
+      "bier_id": "erdinger",
+      "bier_name": "Erdinger Weißbier",
       "markt_name": "Netto Marken-Discount",
       "markt_ort": "Warburg",
       "entfernung_km": 8.9,
@@ -58,34 +124,54 @@
         "Wolfhagen"
       ],
       "ort_verifiziert": true,
-      "titel": "20 x 0,33 l zzgl. Pfand 3.10",
-      "preis": "9,99",
-      "gueltig_bis": "2026-11-28T22:59:59Z",
+      "titel": "11 x 0,5 l Hell oder Alkoholfrei zzgl. Pfand 2.38",
+      "preis": "8,99",
+      "gueltig_bis": "2026-12-05T22:59:59Z",
+      "gebinde_typ": "Mehrpack",
+      "anzahl": 11,
+      "einzelgroesse_l": 0.5,
+      "gesamt_l": 5.5,
+      "preis_pro_liter": "1,63",
+      "quelle": "marktguru"
+    },
+    {
+      "bier_id": "veltins",
+      "bier_name": "Veltins",
+      "markt_name": "nahkauf",
+      "markt_ort": "Zierenberg",
+      "entfernung_km": 9.5,
+      "weitere_orte": [
+        "Wolfhagen"
+      ],
+      "ort_verifiziert": true,
+      "titel": "je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand",
+      "preis": "10,99",
+      "gueltig_bis": "2026-12-05T22:59:59Z",
       "gebinde_typ": "Kasten",
       "anzahl": 20,
-      "einzelgroesse_l": 0.33,
-      "gesamt_l": 6.6,
-      "preis_pro_liter": "1,51",
+      "einzelgroesse_l": 0.5,
+      "gesamt_l": 10.0,
+      "preis_pro_liter": "1,10",
       "quelle": "marktguru"
     },
     {
       "bier_id": "veltins",
       "bier_name": "Veltins",
-      "markt_name": "Netto Marken-Discount",
-      "markt_ort": "Warburg",
-      "entfernung_km": 8.9,
+      "markt_name": "PENNY",
+      "markt_ort": "Habichtswald-Ehlen",
+      "entfernung_km": 13.1,
       "weitere_orte": [
-        "Wolfhagen"
+        "Kassel-Jungfernkopf"
       ],
       "ort_verifiziert": true,
-      "titel": "24 x 0,33 l zzgl. Pfand 3.42",
-      "preis": "13,99",
-      "gueltig_bis": "2026-11-28T22:59:59Z",
+      "titel": "Zzgl. 3.42 Pfand, je 24 x 0,33 l",
+      "preis": "10,99",
+      "gueltig_bis": "2026-12-05T22:59:59Z",
       "gebinde_typ": "Kasten",
       "anzahl": 24,
       "einzelgroesse_l": 0.33,
       "gesamt_l": 7.92,
-      "preis_pro_liter": "1,77",
+      "preis_pro_liter": "1,39",
       "quelle": "marktguru"
     }
   ]

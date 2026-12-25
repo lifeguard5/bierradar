@@ -1,6 +1,6 @@
 {
   "_hinweis": "Automatisch erzeugt vom Bierradar-Scraper. Quelle: marktguru.de. Nicht von Hand bearbeiten.",
-  "stand": "2026-12-24T13:00:39.410896+01:00",
+  "stand": "2026-12-25T12:52:51.913015+01:00",
   "quelle": "marktguru.de",
   "fehler": [],
   "angebote": [
@@ -20,68 +20,6 @@
       "einzelgroesse_l": 0.5,
       "gesamt_l": 10.0,
       "preis_pro_liter": "1,27",
-      "quelle": "marktguru"
-    },
-    {
-      "bier_id": "erdinger",
-      "bier_name": "Erdinger Weißbier",
-      "markt_name": "REWE",
-      "markt_ort": "Breuna",
-      "entfernung_km": 0.3,
-      "weitere_orte": [
-        "Volkmarsen",
-        "Warburg",
-        "Bad Arolsen"
-      ],
-      "ort_verifiziert": true,
-      "titel": "oder Brauhas auch alkoholfrei, je 20 x 0,5-l-Fl.-Kasten zzgl. 3.10 Pfand",
-      "preis": "13,99",
-      "gueltig_bis": "2026-12-24T22:59:59Z",
-      "gebinde_typ": "Kasten",
-      "anzahl": 20,
-      "einzelgroesse_l": 0.5,
-      "gesamt_l": 10.0,
-      "preis_pro_liter": "1,40",
-      "quelle": "marktguru"
-    },
-    {
-      "bier_id": "hasseroeder",
-      "bier_name": "Hasseröder",
-      "markt_name": "Netto Marken-Discount",
-      "markt_ort": "Warburg",
-      "entfernung_km": 8.9,
-      "weitere_orte": [
-        "Wolfhagen"
-      ],
-      "ort_verifiziert": true,
-      "titel": "HINWEIS: MIT NETTO PLUS APP 7.49 € 20 x 0,5 l zzgl. Pfand 3.10",
-      "preis": "8,49",
-      "gueltig_bis": "2026-12-24T22:59:59Z",
-      "gebinde_typ": "Kasten",
-      "anzahl": 20,
-      "einzelgroesse_l": 0.5,
-      "gesamt_l": 10.0,
-      "preis_pro_liter": "0,85",
-      "quelle": "marktguru"
-    },
-    {
-      "bier_id": "veltins",
-      "bier_name": "Veltins",
-      "markt_name": "Netto Marken-Discount",
-      "markt_ort": "Warburg",
-      "entfernung_km": 8.9,
-      "weitere_orte": [
-        "Wolfhagen"
-      ],
-      "ort_verifiziert": true,
-      "titel": "24 x 0,33 Liter zzgl.",
-      "preis": "14,99",
-      "gueltig_bis": "2026-12-24T22:59:59Z",
-      "gebinde_typ": "Kasten",
-      "anzahl": 24,
-      "einzelgroesse_l": 0.33,
-      "gesamt_l": 7.92,
-      "preis_pro_liter": "1,89",
       "quelle": "marktguru"
     }
   ]
